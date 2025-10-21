@@ -45,6 +45,7 @@
     },
     "68357972-bd25-47e2-a098-c7932a923182": {
       "@type": "image",
+      "align": "center",
       "alt": "Plone Foundation Logo",
       "href": [
         {
@@ -53,16 +54,17 @@
         }
       ],
       "image_field": "image",
+      "size": "l",
       "url": "resolveuid/a58ccead718140c1baa98d43595fc3e6"
     },
     "ae41d44d-c4b1-426c-acf6-2e28cb9a97a0": {
       "@type": "slate",
-      "plaintext": "Find out more about Plone",
+      "plaintext": "Tutorial de Plone na Python Brasil 2025",
       "value": [
         {
           "children": [
             {
-              "text": "Find out more about Plone"
+              "text": "Tutorial de Plone na Python Brasil 2025"
             }
           ],
           "type": "h3"
@@ -241,27 +243,26 @@
   "creators": [
     "admin"
   ],
-  "description": "",
+  "description": "Site do treinamento de Plone",
   "effective": null,
-  "exclude_from_nav": false,
   "expires": null,
   "exportimport.constrains": {},
   "exportimport.conversation": [],
-  "exportimport.versions": {},
   "id": "Plone",
   "is_folderish": true,
-  "items_total": 0,
+  "items_total": 2,
   "language": "##DEFAULT##",
+  "layout": "document_view",
   "lock": {
     "locked": false,
     "stealable": true
   },
-  "parent": {},
   "review_state": null,
   "rights": "",
   "subjects": [],
-  "table_of_contents": null,
-  "title": "Project Title",
+  "title": "Python Brasil 2025",
   "type_title": "Plone Site",
-  "workflow_history": {}
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
 }

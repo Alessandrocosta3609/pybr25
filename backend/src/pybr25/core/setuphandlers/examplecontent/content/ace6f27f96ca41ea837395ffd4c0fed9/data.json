@@ -1,0 +1,54 @@
+{
+  "@id": "/sobre/connectapp",
+  "@type": "Link",
+  "UID": "ace6f27f96ca41ea837395ffd4c0fed9",
+  "allow_discussion": null,
+  "changeNote": "",
+  "contributors": [],
+  "created": "2025-10-21T16:32:39+00:00",
+  "creators": [
+    "admin"
+  ],
+  "description": "Entre aqui para saber mais",
+  "effective": "2025-10-21T16:37:17+00:00",
+  "exclude_from_nav": false,
+  "expires": null,
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "connectapp",
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "link_redirect_view",
+  "lock": {},
+  "modified": "2025-10-21T16:37:17+00:00",
+  "nav_title": null,
+  "preview_caption_link": null,
+  "remoteUrl": "https://dinamicasp.com.br/connect-app/",
+  "review_state": "published",
+  "rights": "",
+  "subjects": [],
+  "title": "Conhe\u00e7a mais sobre nossa aplica\u00e7\u00e3o",
+  "type_title": "Link",
+  "version": "current",
+  "versioning_enabled": true,
+  "workflow_history": {
+    "simple_publication_workflow": [
+      {
+        "action": null,
+        "actor": "admin",
+        "comments": "",
+        "review_state": "private",
+        "time": "2025-10-21T16:32:39+00:00"
+      },
+      {
+        "action": "publish",
+        "actor": "admin",
+        "comments": "",
+        "review_state": "published",
+        "time": "2025-10-21T16:37:17+00:00"
+      }
+    ]
+  },
+  "working_copy": null,
+  "working_copy_of": null
+}

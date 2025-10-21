@@ -1,0 +1,39 @@
+{
+  "@id": "/sobre/logo-login.png",
+  "@type": "Image",
+  "UID": "52146c4451364b9abe90730eec707d52",
+  "allow_discussion": null,
+  "contributors": [],
+  "created": "2025-10-21T14:58:06+00:00",
+  "creators": [
+    "admin"
+  ],
+  "description": "",
+  "effective": null,
+  "expires": null,
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "logo-login.png",
+  "image": {
+    "blob_path": "52146c4451364b9abe90730eec707d52/image/Logo-Login.png",
+    "content-type": "image/png",
+    "filename": "Logo-Login.png",
+    "height": 256,
+    "size": 6494,
+    "width": 256
+  },
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "image_view",
+  "lock": {},
+  "modified": "2025-10-21T14:58:07+00:00",
+  "review_state": null,
+  "rights": "",
+  "subjects": [],
+  "title": "Logo-Login.png",
+  "type_title": "Image",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}
